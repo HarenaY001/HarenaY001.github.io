@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Yihan Yang — professional experience, projects, and creative work.">
+  <title>Yihan Yang · Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap">
+    <a class="wordmark" href="#home" aria-label="Yihan Yang home">Yihan Yang<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#art">Art</a></nav>
+    <a class="github" href="https://github.com/HarenaY001" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="home">
+      <div class="eyebrow">PERSONAL PORTFOLIO</div>
+      <h1>Curiosity.<br>In practice<span class="brand-dot">.</span></h1>
+      <div class="hero-bottom"><p id="intro">A space for my professional experience, projects, and creative work.</p><a class="button" href="#experience">Explore my work</a></div>
+      <div class="hero-note"><span>YIHAN YANG</span><span>WORK · PROJECTS · ART</span></div>
+    </section>
+    <section class="section wrap" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><div><p class="eyebrow">BACKGROUND</p><h2 id="experience-title">Professional<br>experience</h2></div><p>The roles, responsibilities, and lessons that shape my work.</p></div>
+      <div id="experience-list"></div>
+    </section>
+    <section class="project-section" id="projects" aria-labelledby="projects-title"><div class="wrap section">
+      <div class="section-heading"><div><p class="eyebrow">IDEAS INTO PRACTICE</p><h2 id="projects-title">Project experience</h2></div><p>A closer look at the questions I explore and the things I build.</p></div>
+      <div class="project-grid" id="project-list"></div>
+    </div></section>
+    <section class="section wrap art-section" id="art" aria-labelledby="art-title">
+      <div class="section-heading"><div><p class="eyebrow">A DIFFERENT PERSPECTIVE</p><h2 id="art-title">Art & creative work</h2></div><p>Room for experiments, observations, and personal expression.</p></div>
+      <div class="art-grid" id="art-list"></div>
+      <p class="art-caption">A collection, always in progress.</p>
+    </section>
+    <section class="contact wrap"><p class="eyebrow">KEEP IN TOUCH</p><h2>Let’s connect.</h2><div class="contact-links"><a href="https://github.com/HarenaY001" target="_blank" rel="noopener noreferrer">Find me on GitHub</a><a id="email-link" hidden>Email me</a></div></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> Yihan Yang</span><a href="#home">Back to top</a></footer>
+  <dialog id="art-dialog" aria-labelledby="dialog-title"><button class="close" type="button" aria-label="Close artwork">Close ×</button><img id="dialog-image" alt=""><h3 id="dialog-title"></h3><p id="dialog-description"></p></dialog>
+</body>
+</html>
