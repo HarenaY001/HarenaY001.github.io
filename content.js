@@ -2,7 +2,7 @@
 // 数组目前为空：没有放入虚构的经历或作品。
 window.portfolio = {
   intro: "A space for my professional experience, projects, and creative work.",
-  email: "", // 填写后，页底自动出现 Email me。
+  email: "Ryaniyihan@gmail.com", // 填写后，页底自动出现 Email me。
   experience: [
     // 复制下面的对象，删除开头的 //，然后填入自己的经历。
     // { role: "Your role", organization: "Organization", period: "2025–2026", description: "Describe your responsibilities and contribution." },
