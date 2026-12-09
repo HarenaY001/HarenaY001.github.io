@@ -1,15 +1,53 @@
 // 主要修改这个文件。引号、逗号和方括号请保留。
-// 数组目前为空：没有放入虚构的经历或作品。
+// 经历与工作案例依据简历整理；艺术作品配置保留。
 window.portfolio = {
-  intro: "A space for my professional experience, projects, and creative work.",
+  intro: "I’m a Statistics and Data undergraduate at the University of Washington, expecting to graduate in June 2028. I work with Python, R, SQL, and Java, with experience in reporting automation, data reconciliation, and financial dashboards. I’m working toward a career in machine learning engineering.",
   email: "Ryaniyihan@gmail.com", // 填写后，页底自动出现 Email me。
   experience: [
-    // 复制下面的对象，删除开头的 //，然后填入自己的经历。
-    // { role: "Your role", organization: "Organization", period: "2025–2026", description: "Describe your responsibilities and contribution." },
-  ],
+  {
+    "role": "Internal Controls Analyst",
+    "organization": "Tomato Interactive Limited, BlueFocus · Beijing, China",
+    "period": "June 2026 – September 2026",
+    "description": "Developed an AI-assisted reporting application with Python, FastAPI, and pandas, reducing financial reporting time by 15%. Automated monthly calculations and standardized Excel reports with configurable classification rules, currency conversions, and tax and rebate adjustments. Reconciled operational and financial spreadsheets to verify consistency across 100+ records per month."
+  },
+  {
+    "role": "Internal Controls Analyst",
+    "organization": "Tomato Interactive Limited, BlueFocus · Beijing, China",
+    "period": "July 2025 – August 2025",
+    "description": "Built dashboards tracking performance across 100+ clients and departmental cash flow. Analyzed client performance and recommended portfolio changes aimed at improving cash flow and profitability. Maintained reporting consistency through daily data updates and revisions to formulas and approval logic."
+  },
+  {
+    "role": "President of the Media Department",
+    "organization": "Chinese Theater Club, University of Washington · Seattle, WA",
+    "period": "January 2025 – October 2026",
+    "description": "Designed and planned stage props around each production’s creative requirements, reducing production costs by 50%. Collaborated across club departments to deliver quarterly theatrical productions attended by 150+ audience members."
+  }
+],
   projects: [
-    // { title: "Project title", category: "Data Science", description: "The problem, your contribution, and what you learned.", tags: ["Python", "SQL"], url: "https://github.com/HarenaY001/REPOSITORY" },
-  ],
+  {
+    "title": "Financial Reporting Automation",
+    "category": "Internship work · 2026",
+    "description": "Automated accounts receivable and payable reporting using Python, FastAPI, and pandas. Combined configurable financial rules with spreadsheet reconciliation to reduce reporting time by 15% and check 100+ records each month. Completed as part of my internal controls internship at Tomato Interactive Limited, BlueFocus.",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "pandas",
+      "Data reconciliation"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Client Performance & Cash Flow Dashboards",
+    "category": "Internship work · 2025",
+    "description": "Built dashboards covering 100+ clients and departmental cash flow to support financial monitoring and decision-making. Analyzed client performance, maintained reporting formulas, and recommended portfolio adjustments. Completed as part of my internal controls internship at Tomato Interactive Limited, BlueFocus.",
+    "tags": [
+      "Dashboard development",
+      "Financial analysis",
+      "Reporting"
+    ],
+    "url": ""
+  }
+],
   artworks: [
   {
     title: "Stage 1 · 01",
